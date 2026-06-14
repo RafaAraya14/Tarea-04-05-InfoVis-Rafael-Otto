@@ -1,0 +1,49 @@
+<svg width="500" height="400" 
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:v="https://arce.github.io/odviz">
+  
+  <style>
+    /* Estilos opcionales para resaltar la interactividad al pasar el mouse */
+    a:hover rect { fill-opacity: 0.95; stroke-width: 3px; }
+  </style>
+
+  <rect width="500" height="400" fill="#f8f9fa" rx="10"/>
+  <text x="250" y="30" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#2C3E50">Distribución de Colesterol por Nivel de Estrés</text>
+  
+  <line x1="60" y1="50" x2="60" y2="350" stroke="#333" stroke-width="2"/>
+  <line x1="60" y1="350" x2="460" y2="350" stroke="#333" stroke-width="2"/>
+  
+  <line x1="60" y1="350" x2="460" y2="350" stroke="#ddd" stroke-dasharray="4"/>
+  <text x="50" y="354" font-family="Arial" font-size="11" text-anchor="end" fill="#555">140</text>
+  <line x1="60" y1="262" x2="460" y2="262" stroke="#ddd" stroke-dasharray="4"/>
+  <text x="50" y="266" font-family="Arial" font-size="11" text-anchor="end" fill="#555">190</text>
+  <line x1="60" y1="174" x2="460" y2="174" stroke="#ddd" stroke-dasharray="4"/>
+  <text x="50" y="178" font-family="Arial" font-size="11" text-anchor="end" fill="#555">240</text>
+  <line x1="60" y1="85" x2="460" y2="85" stroke="#ddd" stroke-dasharray="4"/>
+  <text x="50" y="89" font-family="Arial" font-size="11" text-anchor="end" fill="#555">290</text>
+  
+  {% for b in boxes %}
+  <g>
+    <a href="#row_{{ loop.index }}" id="shape_{{ loop.index }}">
+      <line x1="{{ b.x }}" y1="{{ b.ymin }}" x2="{{ b.x }}" y2="{{ b.ymax }}" stroke="#2C3E50" stroke-width="1.5"/>
+      <line x1="{{ b.xl }}" y1="{{ b.ymin }}" x2="{{ b.xr }}" y2="{{ b.ymin }}" stroke="#2C3E50" stroke-width="1.5"/>
+      <line x1="{{ b.xl }}" y1="{{ b.ymax }}" x2="{{ b.xr }}" y2="{{ b.ymax }}" stroke="#2C3E50" stroke-width="1.5"/>
+      
+      <rect x="{{ b.xrect }}" y="{{ b.ytop }}" width="60" height="{{ b.h }}" fill="{{ b.color }}" stroke="#2C3E50" stroke-width="2" fill-opacity="0.75"/>
+      
+      <line x1="{{ b.xrect }}" y1="{{ b.ymed }}" x2="{{ b.x + 30 }}" y2="{{ b.ymed }}" stroke="#000" stroke-width="3"/>
+    </a>
+    
+    <text x="{{ b.x }}" y="370" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle" fill="#2C3E50">{{ b.level }}</text>
+  </g>
+  {% endfor %}
+  
+  <text x="260" y="390" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle" fill="#2C3E50">Nivel de Estrés</text>
+  <text x="20" y="200" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle" transform="rotate(-90 20 200)" fill="#2C3E50">Colesterol (mg/dL)</text>
+
+  <v:table visualization="chart" columns="Nivel_Estrés,Min,Max,Top_Box,Height_Box,Mediana">
+    {% for b in boxes %}
+    <v:row id="row_{{ loop.index }}">{{ b.level }},{{ b.ymin }},{{ b.ymax }},{{ b.ytop }},{{ b.h }},{{ b.ymed }}</v:row>
+    {% endfor %}
+  </v:table>
+</svg>

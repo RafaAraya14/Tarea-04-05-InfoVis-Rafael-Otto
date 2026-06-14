@@ -1,0 +1,802 @@
+<svg width="850" height="850" 
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:v="https://arce.github.io/odviz">
+  
+  <style>
+    /* Efecto visual opcional al posicionar el cursor sobre los bloques de datos */
+    a:hover rect { filter: brightness(0.9); stroke: #333; stroke-width: 1px; }
+  </style>
+
+  <rect width="850" height="850" fill="#f8f9fa" rx="12"/>
+  
+  <text x="425" y="35" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle" fill="#2C3E50">Matriz Multidimensional de Comparación de Hábitos</text>
+  
+  <rect x="90" y="215" width="110" height="110" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+  <rect x="90" y="360" width="110" height="110" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+  <rect x="235" y="360" width="110" height="110" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+  <rect x="90" y="505" width="110" height="110" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+  <rect x="235" y="505" width="110" height="110" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+  <rect x="380" y="505" width="110" height="110" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+  <rect x="90" y="650" width="110" height="110" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+  <rect x="235" y="650" width="110" height="110" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+  <rect x="380" y="650" width="110" height="110" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+  <rect x="525" y="650" width="110" height="110" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+  
+  <a href="#row_0" id="shape_0">
+    <rect x="90" y="309.2857" width="36.6667" height="15.7143" fill="#86A5B9">
+      <title>Total: 278 personas</title>
+    </rect>
+  </a>
+  <a href="#row_1" id="shape_1">
+    <rect x="126.6667" y="309.2857" width="36.6667" height="15.7143" fill="#7F9FB4">
+      <title>Total: 298 personas</title>
+    </rect>
+  </a>
+  <a href="#row_2" id="shape_2">
+    <rect x="163.3333" y="309.2857" width="36.6667" height="15.7143" fill="#7B9CB1">
+      <title>Total: 309 personas</title>
+    </rect>
+  </a>
+  <a href="#row_3" id="shape_3">
+    <rect x="90" y="293.5714" width="36.6667" height="15.7143" fill="#1F5274">
+      <title>Total: 565 personas</title>
+    </rect>
+  </a>
+  <a href="#row_4" id="shape_4">
+    <rect x="126.6667" y="293.5714" width="36.6667" height="15.7143" fill="#245678">
+      <title>Total: 551 personas</title>
+    </rect>
+  </a>
+  <a href="#row_5" id="shape_5">
+    <rect x="163.3333" y="293.5714" width="36.6667" height="15.7143" fill="#1F5274">
+      <title>Total: 565 personas</title>
+    </rect>
+  </a>
+  <a href="#row_6" id="shape_6">
+    <rect x="90" y="277.8571" width="36.6667" height="15.7143" fill="#2F5F7F">
+      <title>Total: 519 personas</title>
+    </rect>
+  </a>
+  <a href="#row_7" id="shape_7">
+    <rect x="126.6667" y="277.8571" width="36.6667" height="15.7143" fill="#2A5B7C">
+      <title>Total: 533 personas</title>
+    </rect>
+  </a>
+  <a href="#row_8" id="shape_8">
+    <rect x="163.3333" y="277.8571" width="36.6667" height="15.7143" fill="#245678">
+      <title>Total: 550 personas</title>
+    </rect>
+  </a>
+  <a href="#row_9" id="shape_9">
+    <rect x="90" y="262.1429" width="36.6667" height="15.7143" fill="#2B5C7D">
+      <title>Total: 530 personas</title>
+    </rect>
+  </a>
+  <a href="#row_10" id="shape_10">
+    <rect x="126.6667" y="262.1429" width="36.6667" height="15.7143" fill="#245678">
+      <title>Total: 551 personas</title>
+    </rect>
+  </a>
+  <a href="#row_11" id="shape_11">
+    <rect x="163.3333" y="262.1429" width="36.6667" height="15.7143" fill="#245678">
+      <title>Total: 550 personas</title>
+    </rect>
+  </a>
+  <a href="#row_12" id="shape_12">
+    <rect x="90" y="246.4286" width="36.6667" height="15.7143" fill="#2A5B7C">
+      <title>Total: 534 personas</title>
+    </rect>
+  </a>
+  <a href="#row_13" id="shape_13">
+    <rect x="126.6667" y="246.4286" width="36.6667" height="15.7143" fill="#225577">
+      <title>Total: 555 personas</title>
+    </rect>
+  </a>
+  <a href="#row_14" id="shape_14">
+    <rect x="163.3333" y="246.4286" width="36.6667" height="15.7143" fill="#2D5D7E">
+      <title>Total: 526 personas</title>
+    </rect>
+  </a>
+  <a href="#row_15" id="shape_15">
+    <rect x="90" y="230.7143" width="36.6667" height="15.7143" fill="#235677">
+      <title>Total: 552 personas</title>
+    </rect>
+  </a>
+  <a href="#row_16" id="shape_16">
+    <rect x="126.6667" y="230.7143" width="36.6667" height="15.7143" fill="#225476">
+      <title>Total: 557 personas</title>
+    </rect>
+  </a>
+  <a href="#row_17" id="shape_17">
+    <rect x="163.3333" y="230.7143" width="36.6667" height="15.7143" fill="#1B4F72">
+      <title>Total: 575 personas</title>
+    </rect>
+  </a>
+  <a href="#row_18" id="shape_18">
+    <rect x="90" y="215" width="36.6667" height="15.7143" fill="#84A2B7">
+      <title>Total: 286 personas</title>
+    </rect>
+  </a>
+  <a href="#row_19" id="shape_19">
+    <rect x="126.6667" y="215" width="36.6667" height="15.7143" fill="#86A4B8">
+      <title>Total: 280 personas</title>
+    </rect>
+  </a>
+  <a href="#row_20" id="shape_20">
+    <rect x="163.3333" y="215" width="36.6667" height="15.7143" fill="#84A2B7">
+      <title>Total: 286 personas</title>
+    </rect>
+  </a>
+  <a href="#row_21" id="shape_21">
+    <rect x="90" y="433.3333" width="36.6667" height="36.6667" fill="#265879">
+      <title>Total: 1085 personas</title>
+    </rect>
+  </a>
+  <a href="#row_22" id="shape_22">
+    <rect x="126.6667" y="433.3333" width="36.6667" height="36.6667" fill="#1B4F72">
+      <title>Total: 1147 personas</title>
+    </rect>
+  </a>
+  <a href="#row_23" id="shape_23">
+    <rect x="163.3333" y="433.3333" width="36.6667" height="36.6667" fill="#1B4F72">
+      <title>Total: 1147 personas</title>
+    </rect>
+  </a>
+  <a href="#row_24" id="shape_24">
+    <rect x="90" y="396.6667" width="36.6667" height="36.6667" fill="#27587A">
+      <title>Total: 1082 personas</title>
+    </rect>
+  </a>
+  <a href="#row_25" id="shape_25">
+    <rect x="126.6667" y="396.6667" width="36.6667" height="36.6667" fill="#2A5B7C">
+      <title>Total: 1063 personas</title>
+    </rect>
+  </a>
+  <a href="#row_26" id="shape_26">
+    <rect x="163.3333" y="396.6667" width="36.6667" height="36.6667" fill="#26587A">
+      <title>Total: 1084 personas</title>
+    </rect>
+  </a>
+  <a href="#row_27" id="shape_27">
+    <rect x="90" y="360" width="36.6667" height="36.6667" fill="#26587A">
+      <title>Total: 1084 personas</title>
+    </rect>
+  </a>
+  <a href="#row_28" id="shape_28">
+    <rect x="126.6667" y="360" width="36.6667" height="36.6667" fill="#225577">
+      <title>Total: 1107 personas</title>
+    </rect>
+  </a>
+  <a href="#row_29" id="shape_29">
+    <rect x="163.3333" y="360" width="36.6667" height="36.6667" fill="#205375">
+      <title>Total: 1121 personas</title>
+    </rect>
+  </a>
+  <a href="#row_30" id="shape_30">
+    <rect x="235" y="433.3333" width="15.7143" height="36.6667" fill="#85A4B8">
+      <title>Total: 291 personas</title>
+    </rect>
+  </a>
+  <a href="#row_31" id="shape_31">
+    <rect x="250.7143" y="433.3333" width="15.7143" height="36.6667" fill="#245678">
+      <title>Total: 570 personas</title>
+    </rect>
+  </a>
+  <a href="#row_32" id="shape_32">
+    <rect x="266.4286" y="433.3333" width="15.7143" height="36.6667" fill="#235678">
+      <title>Total: 571 personas</title>
+    </rect>
+  </a>
+  <a href="#row_33" id="shape_33">
+    <rect x="282.1429" y="433.3333" width="15.7143" height="36.6667" fill="#305F80">
+      <title>Total: 536 personas</title>
+    </rect>
+  </a>
+  <a href="#row_34" id="shape_34">
+    <rect x="297.8571" y="433.3333" width="15.7143" height="36.6667" fill="#295A7B">
+      <title>Total: 554 personas</title>
+    </rect>
+  </a>
+  <a href="#row_35" id="shape_35">
+    <rect x="313.5714" y="433.3333" width="15.7143" height="36.6667" fill="#1B4F72">
+      <title>Total: 595 personas</title>
+    </rect>
+  </a>
+  <a href="#row_36" id="shape_36">
+    <rect x="329.2857" y="433.3333" width="15.7143" height="36.6667" fill="#8DAABD">
+      <title>Total: 268 personas</title>
+    </rect>
+  </a>
+  <a href="#row_37" id="shape_37">
+    <rect x="235" y="396.6667" width="15.7143" height="36.6667" fill="#85A4B8">
+      <title>Total: 292 personas</title>
+    </rect>
+  </a>
+  <a href="#row_38" id="shape_38">
+    <rect x="250.7143" y="396.6667" width="15.7143" height="36.6667" fill="#326181">
+      <title>Total: 530 personas</title>
+    </rect>
+  </a>
+  <a href="#row_39" id="shape_39">
+    <rect x="266.4286" y="396.6667" width="15.7143" height="36.6667" fill="#426E8C">
+      <title>Total: 483 personas</title>
+    </rect>
+  </a>
+  <a href="#row_40" id="shape_40">
+    <rect x="282.1429" y="396.6667" width="15.7143" height="36.6667" fill="#2B5C7D">
+      <title>Total: 549 personas</title>
+    </rect>
+  </a>
+  <a href="#row_41" id="shape_41">
+    <rect x="297.8571" y="396.6667" width="15.7143" height="36.6667" fill="#306080">
+      <title>Total: 535 personas</title>
+    </rect>
+  </a>
+  <a href="#row_42" id="shape_42">
+    <rect x="313.5714" y="396.6667" width="15.7143" height="36.6667" fill="#2A5B7C">
+      <title>Total: 552 personas</title>
+    </rect>
+  </a>
+  <a href="#row_43" id="shape_43">
+    <rect x="329.2857" y="396.6667" width="15.7143" height="36.6667" fill="#84A2B7">
+      <title>Total: 296 personas</title>
+    </rect>
+  </a>
+  <a href="#row_44" id="shape_44">
+    <rect x="235" y="360" width="15.7143" height="36.6667" fill="#81A1B5">
+      <title>Total: 302 personas</title>
+    </rect>
+  </a>
+  <a href="#row_45" id="shape_45">
+    <rect x="250.7143" y="360" width="15.7143" height="36.6667" fill="#215476">
+      <title>Total: 578 personas</title>
+    </rect>
+  </a>
+  <a href="#row_46" id="shape_46">
+    <rect x="266.4286" y="360" width="15.7143" height="36.6667" fill="#2C5C7D">
+      <title>Total: 547 personas</title>
+    </rect>
+  </a>
+  <a href="#row_47" id="shape_47">
+    <rect x="282.1429" y="360" width="15.7143" height="36.6667" fill="#2C5D7D">
+      <title>Total: 546 personas</title>
+    </rect>
+  </a>
+  <a href="#row_48" id="shape_48">
+    <rect x="297.8571" y="360" width="15.7143" height="36.6667" fill="#326181">
+      <title>Total: 529 personas</title>
+    </rect>
+  </a>
+  <a href="#row_49" id="shape_49">
+    <rect x="313.5714" y="360" width="15.7143" height="36.6667" fill="#305F80">
+      <title>Total: 536 personas</title>
+    </rect>
+  </a>
+  <a href="#row_50" id="shape_50">
+    <rect x="329.2857" y="360" width="15.7143" height="36.6667" fill="#87A5B9">
+      <title>Total: 285 personas</title>
+    </rect>
+  </a>
+  <a href="#row_51" id="shape_51">
+    <rect x="90" y="560" width="36.6667" height="55" fill="#316080">
+      <title>Total: 1575 personas</title>
+    </rect>
+  </a>
+  <a href="#row_52" id="shape_52">
+    <rect x="126.6667" y="560" width="36.6667" height="55" fill="#26587A">
+      <title>Total: 1660 personas</title>
+    </rect>
+  </a>
+  <a href="#row_53" id="shape_53">
+    <rect x="163.3333" y="560" width="36.6667" height="55" fill="#2F5F7F">
+      <title>Total: 1592 personas</title>
+    </rect>
+  </a>
+  <a href="#row_54" id="shape_54">
+    <rect x="90" y="505" width="36.6667" height="55" fill="#245678">
+      <title>Total: 1683 personas</title>
+    </rect>
+  </a>
+  <a href="#row_55" id="shape_55">
+    <rect x="126.6667" y="505" width="36.6667" height="55" fill="#27587A">
+      <title>Total: 1658 personas</title>
+    </rect>
+  </a>
+  <a href="#row_56" id="shape_56">
+    <rect x="163.3333" y="505" width="36.6667" height="55" fill="#1B4F72">
+      <title>Total: 1757 personas</title>
+    </rect>
+  </a>
+  <a href="#row_57" id="shape_57">
+    <rect x="235" y="560" width="15.7143" height="55" fill="#8CA9BC">
+      <title>Total: 397 personas</title>
+    </rect>
+  </a>
+  <a href="#row_58" id="shape_58">
+    <rect x="250.7143" y="560" width="15.7143" height="55" fill="#265879">
+      <title>Total: 818 personas</title>
+    </rect>
+  </a>
+  <a href="#row_59" id="shape_59">
+    <rect x="266.4286" y="560" width="15.7143" height="55" fill="#27587A">
+      <title>Total: 817 personas</title>
+    </rect>
+  </a>
+  <a href="#row_60" id="shape_60">
+    <rect x="282.1429" y="560" width="15.7143" height="55" fill="#2A5B7C">
+      <title>Total: 804 personas</title>
+    </rect>
+  </a>
+  <a href="#row_61" id="shape_61">
+    <rect x="297.8571" y="560" width="15.7143" height="55" fill="#306080">
+      <title>Total: 776 personas</title>
+    </rect>
+  </a>
+  <a href="#row_62" id="shape_62">
+    <rect x="313.5714" y="560" width="15.7143" height="55" fill="#265879">
+      <title>Total: 820 personas</title>
+    </rect>
+  </a>
+  <a href="#row_63" id="shape_63">
+    <rect x="329.2857" y="560" width="15.7143" height="55" fill="#8AA8BB">
+      <title>Total: 403 personas</title>
+    </rect>
+  </a>
+  <a href="#row_64" id="shape_64">
+    <rect x="235" y="505" width="15.7143" height="55" fill="#7697AE">
+      <title>Total: 488 personas</title>
+    </rect>
+  </a>
+  <a href="#row_65" id="shape_65">
+    <rect x="250.7143" y="505" width="15.7143" height="55" fill="#1B4F72">
+      <title>Total: 865 personas</title>
+    </rect>
+  </a>
+  <a href="#row_66" id="shape_66">
+    <rect x="266.4286" y="505" width="15.7143" height="55" fill="#2E5E7F">
+      <title>Total: 785 personas</title>
+    </rect>
+  </a>
+  <a href="#row_67" id="shape_67">
+    <rect x="282.1429" y="505" width="15.7143" height="55" fill="#245678">
+      <title>Total: 828 personas</title>
+    </rect>
+  </a>
+  <a href="#row_68" id="shape_68">
+    <rect x="297.8571" y="505" width="15.7143" height="55" fill="#215476">
+      <title>Total: 838 personas</title>
+    </rect>
+  </a>
+  <a href="#row_69" id="shape_69">
+    <rect x="313.5714" y="505" width="15.7143" height="55" fill="#1B4F72">
+      <title>Total: 865 personas</title>
+    </rect>
+  </a>
+  <a href="#row_70" id="shape_70">
+    <rect x="329.2857" y="505" width="15.7143" height="55" fill="#809FB4">
+      <title>Total: 446 personas</title>
+    </rect>
+  </a>
+  <a href="#row_71" id="shape_71">
+    <rect x="380" y="560" width="36.6667" height="55" fill="#27587A">
+      <title>Total: 1638 personas</title>
+    </rect>
+  </a>
+  <a href="#row_72" id="shape_72">
+    <rect x="416.6667" y="560" width="36.6667" height="55" fill="#306080">
+      <title>Total: 1557 personas</title>
+    </rect>
+  </a>
+  <a href="#row_73" id="shape_73">
+    <rect x="453.3333" y="560" width="36.6667" height="55" fill="#285A7B">
+      <title>Total: 1625 personas</title>
+    </rect>
+  </a>
+  <a href="#row_74" id="shape_74">
+    <rect x="380" y="505" width="36.6667" height="55" fill="#1B4F72">
+      <title>Total: 1735 personas</title>
+    </rect>
+  </a>
+  <a href="#row_75" id="shape_75">
+    <rect x="416.6667" y="505" width="36.6667" height="55" fill="#225577">
+      <title>Total: 1674 personas</title>
+    </rect>
+  </a>
+  <a href="#row_76" id="shape_76">
+    <rect x="453.3333" y="505" width="36.6667" height="55" fill="#205375">
+      <title>Total: 1691 personas</title>
+    </rect>
+  </a>
+  <a href="#row_77" id="shape_77">
+    <rect x="90" y="723.3333" width="36.6667" height="36.6667" fill="#265779">
+      <title>Total: 1090 personas</title>
+    </rect>
+  </a>
+  <a href="#row_78" id="shape_78">
+    <rect x="126.6667" y="723.3333" width="36.6667" height="36.6667" fill="#245678">
+      <title>Total: 1097 personas</title>
+    </rect>
+  </a>
+  <a href="#row_79" id="shape_79">
+    <rect x="163.3333" y="723.3333" width="36.6667" height="36.6667" fill="#205375">
+      <title>Total: 1121 personas</title>
+    </rect>
+  </a>
+  <a href="#row_80" id="shape_80">
+    <rect x="90" y="686.6667" width="36.6667" height="36.6667" fill="#265879">
+      <title>Total: 1086 personas</title>
+    </rect>
+  </a>
+  <a href="#row_81" id="shape_81">
+    <rect x="126.6667" y="686.6667" width="36.6667" height="36.6667" fill="#1C5073">
+      <title>Total: 1140 personas</title>
+    </rect>
+  </a>
+  <a href="#row_82" id="shape_82">
+    <rect x="163.3333" y="686.6667" width="36.6667" height="36.6667" fill="#1B4F72">
+      <title>Total: 1148 personas</title>
+    </rect>
+  </a>
+  <a href="#row_83" id="shape_83">
+    <rect x="90" y="650" width="36.6667" height="36.6667" fill="#27597A">
+      <title>Total: 1081 personas</title>
+    </rect>
+  </a>
+  <a href="#row_84" id="shape_84">
+    <rect x="126.6667" y="650" width="36.6667" height="36.6667" fill="#28597A">
+      <title>Total: 1079 personas</title>
+    </rect>
+  </a>
+  <a href="#row_85" id="shape_85">
+    <rect x="163.3333" y="650" width="36.6667" height="36.6667" fill="#265879">
+      <title>Total: 1086 personas</title>
+    </rect>
+  </a>
+  <a href="#row_86" id="shape_86">
+    <rect x="235" y="723.3333" width="15.7143" height="36.6667" fill="#7F9FB4">
+      <title>Total: 309 personas</title>
+    </rect>
+  </a>
+  <a href="#row_87" id="shape_87">
+    <rect x="250.7143" y="723.3333" width="15.7143" height="36.6667" fill="#2A5B7C">
+      <title>Total: 551 personas</title>
+    </rect>
+  </a>
+  <a href="#row_88" id="shape_88">
+    <rect x="266.4286" y="723.3333" width="15.7143" height="36.6667" fill="#2B5C7C">
+      <title>Total: 550 personas</title>
+    </rect>
+  </a>
+  <a href="#row_89" id="shape_89">
+    <rect x="282.1429" y="723.3333" width="15.7143" height="36.6667" fill="#326181">
+      <title>Total: 529 personas</title>
+    </rect>
+  </a>
+  <a href="#row_90" id="shape_90">
+    <rect x="297.8571" y="723.3333" width="15.7143" height="36.6667" fill="#366483">
+      <title>Total: 519 personas</title>
+    </rect>
+  </a>
+  <a href="#row_91" id="shape_91">
+    <rect x="313.5714" y="723.3333" width="15.7143" height="36.6667" fill="#1D5073">
+      <title>Total: 590 personas</title>
+    </rect>
+  </a>
+  <a href="#row_92" id="shape_92">
+    <rect x="329.2857" y="723.3333" width="15.7143" height="36.6667" fill="#8EABBE">
+      <title>Total: 266 personas</title>
+    </rect>
+  </a>
+  <a href="#row_93" id="shape_93">
+    <rect x="235" y="686.6667" width="15.7143" height="36.6667" fill="#80A0B5">
+      <title>Total: 305 personas</title>
+    </rect>
+  </a>
+  <a href="#row_94" id="shape_94">
+    <rect x="250.7143" y="686.6667" width="15.7143" height="36.6667" fill="#1B4F72">
+      <title>Total: 595 personas</title>
+    </rect>
+  </a>
+  <a href="#row_95" id="shape_95">
+    <rect x="266.4286" y="686.6667" width="15.7143" height="36.6667" fill="#316181">
+      <title>Total: 531 personas</title>
+    </rect>
+  </a>
+  <a href="#row_96" id="shape_96">
+    <rect x="282.1429" y="686.6667" width="15.7143" height="36.6667" fill="#265879">
+      <title>Total: 563 personas</title>
+    </rect>
+  </a>
+  <a href="#row_97" id="shape_97">
+    <rect x="297.8571" y="686.6667" width="15.7143" height="36.6667" fill="#245678">
+      <title>Total: 569 personas</title>
+    </rect>
+  </a>
+  <a href="#row_98" id="shape_98">
+    <rect x="313.5714" y="686.6667" width="15.7143" height="36.6667" fill="#316080">
+      <title>Total: 533 personas</title>
+    </rect>
+  </a>
+  <a href="#row_99" id="shape_99">
+    <rect x="329.2857" y="686.6667" width="15.7143" height="36.6667" fill="#87A5B9">
+      <title>Total: 286 personas</title>
+    </rect>
+  </a>
+  <a href="#row_100" id="shape_100">
+    <rect x="235" y="650" width="15.7143" height="36.6667" fill="#8DAABD">
+      <title>Total: 270 personas</title>
+    </rect>
+  </a>
+  <a href="#row_101" id="shape_101">
+    <rect x="250.7143" y="650" width="15.7143" height="36.6667" fill="#305F80">
+      <title>Total: 536 personas</title>
+    </rect>
+  </a>
+  <a href="#row_102" id="shape_102">
+    <rect x="266.4286" y="650" width="15.7143" height="36.6667" fill="#346382">
+      <title>Total: 524 personas</title>
+    </rect>
+  </a>
+  <a href="#row_103" id="shape_103">
+    <rect x="282.1429" y="650" width="15.7143" height="36.6667" fill="#2E5E7F">
+      <title>Total: 540 personas</title>
+    </rect>
+  </a>
+  <a href="#row_104" id="shape_104">
+    <rect x="297.8571" y="650" width="15.7143" height="36.6667" fill="#326181">
+      <title>Total: 530 personas</title>
+    </rect>
+  </a>
+  <a href="#row_105" id="shape_105">
+    <rect x="313.5714" y="650" width="15.7143" height="36.6667" fill="#285A7B">
+      <title>Total: 557 personas</title>
+    </rect>
+  </a>
+  <a href="#row_106" id="shape_106">
+    <rect x="329.2857" y="650" width="15.7143" height="36.6667" fill="#82A1B6">
+      <title>Total: 300 personas</title>
+    </rect>
+  </a>
+  <a href="#row_107" id="shape_107">
+    <rect x="380" y="723.3333" width="36.6667" height="36.6667" fill="#1D5073">
+      <title>Total: 1152 personas</title>
+    </rect>
+  </a>
+  <a href="#row_108" id="shape_108">
+    <rect x="416.6667" y="723.3333" width="36.6667" height="36.6667" fill="#26587A">
+      <title>Total: 1098 personas</title>
+    </rect>
+  </a>
+  <a href="#row_109" id="shape_109">
+    <rect x="453.3333" y="723.3333" width="36.6667" height="36.6667" fill="#2E5E7E">
+      <title>Total: 1058 personas</title>
+    </rect>
+  </a>
+  <a href="#row_110" id="shape_110">
+    <rect x="380" y="686.6667" width="36.6667" height="36.6667" fill="#1F5274">
+      <title>Total: 1142 personas</title>
+    </rect>
+  </a>
+  <a href="#row_111" id="shape_111">
+    <rect x="416.6667" y="686.6667" width="36.6667" height="36.6667" fill="#2C5C7D">
+      <title>Total: 1068 personas</title>
+    </rect>
+  </a>
+  <a href="#row_112" id="shape_112">
+    <rect x="453.3333" y="686.6667" width="36.6667" height="36.6667" fill="#1B4F72">
+      <title>Total: 1162 personas</title>
+    </rect>
+  </a>
+  <a href="#row_113" id="shape_113">
+    <rect x="380" y="650" width="36.6667" height="36.6667" fill="#295A7B">
+      <title>Total: 1086 personas</title>
+    </rect>
+  </a>
+  <a href="#row_114" id="shape_114">
+    <rect x="416.6667" y="650" width="36.6667" height="36.6667" fill="#2C5D7D">
+      <title>Total: 1065 personas</title>
+    </rect>
+  </a>
+  <a href="#row_115" id="shape_115">
+    <rect x="453.3333" y="650" width="36.6667" height="36.6667" fill="#28597A">
+      <title>Total: 1092 personas</title>
+    </rect>
+  </a>
+  <a href="#row_116" id="shape_116">
+    <rect x="525" y="723.3333" width="55" height="36.6667" fill="#28597B">
+      <title>Total: 1603 personas</title>
+    </rect>
+  </a>
+  <a href="#row_117" id="shape_117">
+    <rect x="580" y="723.3333" width="55" height="36.6667" fill="#1C5073">
+      <title>Total: 1703 personas</title>
+    </rect>
+  </a>
+  <a href="#row_118" id="shape_118">
+    <rect x="525" y="686.6667" width="55" height="36.6667" fill="#215476">
+      <title>Total: 1660 personas</title>
+    </rect>
+  </a>
+  <a href="#row_119" id="shape_119">
+    <rect x="580" y="686.6667" width="55" height="36.6667" fill="#1B4F72">
+      <title>Total: 1710 personas</title>
+    </rect>
+  </a>
+  <a href="#row_120" id="shape_120">
+    <rect x="525" y="650" width="55" height="36.6667" fill="#2D5D7E">
+      <title>Total: 1564 personas</title>
+    </rect>
+  </a>
+  <a href="#row_121" id="shape_121">
+    <rect x="580" y="650" width="55" height="36.6667" fill="#1E5174">
+      <title>Total: 1688 personas</title>
+    </rect>
+  </a>
+  
+  <rect x="90" y="107" width="110" height="32" fill="#EAECEE" rx="6"/>
+  <text x="145" y="129" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle" fill="#34495E">Ejercicio</text>
+  <rect x="235" y="252" width="110" height="32" fill="#EAECEE" rx="6"/>
+  <text x="290" y="274" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle" fill="#34495E">Sueño</text>
+  <rect x="380" y="397" width="110" height="32" fill="#EAECEE" rx="6"/>
+  <text x="435" y="419" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle" fill="#34495E">Azúcar</text>
+  <rect x="525" y="542" width="110" height="32" fill="#EAECEE" rx="6"/>
+  <text x="580" y="564" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle" fill="#34495E">Fumador</text>
+  <rect x="670" y="687" width="110" height="32" fill="#EAECEE" rx="6"/>
+  <text x="725" y="709" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle" fill="#34495E">Estrés</text>
+  
+  <text x="82" y="321.1429" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">4</text>
+  <text x="82" y="305.4286" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">5</text>
+  <text x="82" y="289.7143" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">6</text>
+  <text x="82" y="274" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">7</text>
+  <text x="82" y="258.2857" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">8</text>
+  <text x="82" y="242.5714" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">9</text>
+  <text x="82" y="226.8571" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">10</text>
+  <text x="82" y="455.6667" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">Low</text>
+  <text x="82" y="419" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">Medium</text>
+  <text x="82" y="382.3333" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">High</text>
+  <text x="82" y="591.5" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">No</text>
+  <text x="82" y="536.5" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">Yes</text>
+  <text x="82" y="745.6667" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">Low</text>
+  <text x="82" y="709" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">Medium</text>
+  <text x="82" y="672.3333" font-family="Arial" font-size="10" text-anchor="end" fill="#5D6D7E">High</text>
+  <text x="108.3333" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">Low</text>
+  <text x="145" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">Medium</text>
+  <text x="181.6667" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">High</text>
+  <text x="242.8571" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">4</text>
+  <text x="258.5714" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">5</text>
+  <text x="274.2857" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">6</text>
+  <text x="290" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">7</text>
+  <text x="305.7143" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">8</text>
+  <text x="321.4286" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">9</text>
+  <text x="337.1429" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">10</text>
+  <text x="398.3333" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">Low</text>
+  <text x="435" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">Medium</text>
+  <text x="471.6667" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">High</text>
+  <text x="552.5" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">No</text>
+  <text x="607.5" y="775" font-family="Arial" font-size="10" text-anchor="middle" fill="#5D6D7E">Yes</text>
+
+  <v:table visualization="chart" columns="ID_Celda,X_Pos,Y_Pos,Cantidad_Personas,Color_Hex">
+    <v:row id="row_0">0,90,309.2857,278,#86A5B9</v:row>
+    <v:row id="row_1">1,126.6667,309.2857,298,#7F9FB4</v:row>
+    <v:row id="row_2">2,163.3333,309.2857,309,#7B9CB1</v:row>
+    <v:row id="row_3">3,90,293.5714,565,#1F5274</v:row>
+    <v:row id="row_4">4,126.6667,293.5714,551,#245678</v:row>
+    <v:row id="row_5">5,163.3333,293.5714,565,#1F5274</v:row>
+    <v:row id="row_6">6,90,277.8571,519,#2F5F7F</v:row>
+    <v:row id="row_7">7,126.6667,277.8571,533,#2A5B7C</v:row>
+    <v:row id="row_8">8,163.3333,277.8571,550,#245678</v:row>
+    <v:row id="row_9">9,90,262.1429,530,#2B5C7D</v:row>
+    <v:row id="row_10">10,126.6667,262.1429,551,#245678</v:row>
+    <v:row id="row_11">11,163.3333,262.1429,550,#245678</v:row>
+    <v:row id="row_12">12,90,246.4286,534,#2A5B7C</v:row>
+    <v:row id="row_13">13,126.6667,246.4286,555,#225577</v:row>
+    <v:row id="row_14">14,163.3333,246.4286,526,#2D5D7E</v:row>
+    <v:row id="row_15">15,90,230.7143,552,#235677</v:row>
+    <v:row id="row_16">16,126.6667,230.7143,557,#225476</v:row>
+    <v:row id="row_17">17,163.3333,230.7143,575,#1B4F72</v:row>
+    <v:row id="row_18">18,90,215,286,#84A2B7</v:row>
+    <v:row id="row_19">19,126.6667,215,280,#86A4B8</v:row>
+    <v:row id="row_20">20,163.3333,215,286,#84A2B7</v:row>
+    <v:row id="row_21">21,90,433.3333,1085,#265879</v:row>
+    <v:row id="row_22">22,126.6667,433.3333,1147,#1B4F72</v:row>
+    <v:row id="row_23">23,163.3333,433.3333,1147,#1B4F72</v:row>
+    <v:row id="row_24">24,90,396.6667,1082,#27587A</v:row>
+    <v:row id="row_25">25,126.6667,396.6667,1063,#2A5B7C</v:row>
+    <v:row id="row_26">26,163.3333,396.6667,1084,#26587A</v:row>
+    <v:row id="row_27">27,90,360,1084,#26587A</v:row>
+    <v:row id="row_28">28,126.6667,360,1107,#225577</v:row>
+    <v:row id="row_29">29,163.3333,360,1121,#205375</v:row>
+    <v:row id="row_30">30,235,433.3333,291,#85A4B8</v:row>
+    <v:row id="row_31">31,250.7143,433.3333,570,#245678</v:row>
+    <v:row id="row_32">32,266.4286,433.3333,571,#235678</v:row>
+    <v:row id="row_33">33,282.1429,433.3333,536,#305F80</v:row>
+    <v:row id="row_34">34,297.8571,433.3333,554,#295A7B</v:row>
+    <v:row id="row_35">35,313.5714,433.3333,595,#1B4F72</v:row>
+    <v:row id="row_36">36,329.2857,433.3333,268,#8DAABD</v:row>
+    <v:row id="row_37">37,235,396.6667,292,#85A4B8</v:row>
+    <v:row id="row_38">38,250.7143,396.6667,530,#326181</v:row>
+    <v:row id="row_39">39,266.4286,396.6667,483,#426E8C</v:row>
+    <v:row id="row_40">40,282.1429,396.6667,549,#2B5C7D</v:row>
+    <v:row id="row_41">41,297.8571,396.6667,535,#306080</v:row>
+    <v:row id="row_42">42,313.5714,396.6667,552,#2A5B7C</v:row>
+    <v:row id="row_43">43,329.2857,396.6667,296,#84A2B7</v:row>
+    <v:row id="row_44">44,235,360,302,#81A1B5</v:row>
+    <v:row id="row_45">45,250.7143,360,578,#215476</v:row>
+    <v:row id="row_46">46,266.4286,360,547,#2C5C7D</v:row>
+    <v:row id="row_47">47,282.1429,360,546,#2C5D7D</v:row>
+    <v:row id="row_48">48,297.8571,360,529,#326181</v:row>
+    <v:row id="row_49">49,313.5714,360,536,#305F80</v:row>
+    <v:row id="row_50">50,329.2857,360,285,#87A5B9</v:row>
+    <v:row id="row_51">51,90,560,1575,#316080</v:row>
+    <v:row id="row_52">52,126.6667,560,1660,#26587A</v:row>
+    <v:row id="row_53">53,163.3333,560,1592,#2F5F7F</v:row>
+    <v:row id="row_54">54,90,505,1683,#245678</v:row>
+    <v:row id="row_55">55,126.6667,505,1658,#27587A</v:row>
+    <v:row id="row_56">56,163.3333,505,1757,#1B4F72</v:row>
+    <v:row id="row_57">57,235,560,397,#8CA9BC</v:row>
+    <v:row id="row_58">58,250.7143,560,818,#265879</v:row>
+    <v:row id="row_59">59,266.4286,560,817,#27587A</v:row>
+    <v:row id="row_60">60,282.1429,560,804,#2A5B7C</v:row>
+    <v:row id="row_61">61,297.8571,560,776,#306080</v:row>
+    <v:row id="row_62">62,313.5714,560,820,#265879</v:row>
+    <v:row id="row_63">63,329.2857,560,403,#8AA8BB</v:row>
+    <v:row id="row_64">64,235,505,488,#7697AE</v:row>
+    <v:row id="row_65">65,250.7143,505,865,#1B4F72</v:row>
+    <v:row id="row_66">66,266.4286,505,785,#2E5E7F</v:row>
+    <v:row id="row_67">67,282.1429,505,828,#245678</v:row>
+    <v:row id="row_68">68,297.8571,505,838,#215476</v:row>
+    <v:row id="row_69">69,313.5714,505,865,#1B4F72</v:row>
+    <v:row id="row_70">70,329.2857,505,446,#809FB4</v:row>
+    <v:row id="row_71">71,380,560,1638,#27587A</v:row>
+    <v:row id="row_72">72,416.6667,560,1557,#306080</v:row>
+    <v:row id="row_73">73,453.3333,560,1625,#285A7B</v:row>
+    <v:row id="row_74">74,380,505,1735,#1B4F72</v:row>
+    <v:row id="row_75">75,416.6667,505,1674,#225577</v:row>
+    <v:row id="row_76">76,453.3333,505,1691,#205375</v:row>
+    <v:row id="row_77">77,90,723.3333,1090,#265779</v:row>
+    <v:row id="row_78">78,126.6667,723.3333,1097,#245678</v:row>
+    <v:row id="row_79">79,163.3333,723.3333,1121,#205375</v:row>
+    <v:row id="row_80">80,90,686.6667,1086,#265879</v:row>
+    <v:row id="row_81">81,126.6667,686.6667,1140,#1C5073</v:row>
+    <v:row id="row_82">82,163.3333,686.6667,1148,#1B4F72</v:row>
+    <v:row id="row_83">83,90,650,1081,#27597A</v:row>
+    <v:row id="row_84">84,126.6667,650,1079,#28597A</v:row>
+    <v:row id="row_85">85,163.3333,650,1086,#265879</v:row>
+    <v:row id="row_86">86,235,723.3333,309,#7F9FB4</v:row>
+    <v:row id="row_87">87,250.7143,723.3333,551,#2A5B7C</v:row>
+    <v:row id="row_88">88,266.4286,723.3333,550,#2B5C7C</v:row>
+    <v:row id="row_89">89,282.1429,723.3333,529,#326181</v:row>
+    <v:row id="row_90">90,297.8571,723.3333,519,#366483</v:row>
+    <v:row id="row_91">91,313.5714,723.3333,590,#1D5073</v:row>
+    <v:row id="row_92">92,329.2857,723.3333,266,#8EABBE</v:row>
+    <v:row id="row_93">93,235,686.6667,305,#80A0B5</v:row>
+    <v:row id="row_94">94,250.7143,686.6667,595,#1B4F72</v:row>
+    <v:row id="row_95">95,266.4286,686.6667,531,#316181</v:row>
+    <v:row id="row_96">96,282.1429,686.6667,563,#265879</v:row>
+    <v:row id="row_97">97,297.8571,686.6667,569,#245678</v:row>
+    <v:row id="row_98">98,313.5714,686.6667,533,#316080</v:row>
+    <v:row id="row_99">99,329.2857,686.6667,286,#87A5B9</v:row>
+    <v:row id="row_100">100,235,650,270,#8DAABD</v:row>
+    <v:row id="row_101">101,250.7143,650,536,#305F80</v:row>
+    <v:row id="row_102">102,266.4286,650,524,#346382</v:row>
+    <v:row id="row_103">103,282.1429,650,540,#2E5E7F</v:row>
+    <v:row id="row_104">104,297.8571,650,530,#326181</v:row>
+    <v:row id="row_105">105,313.5714,650,557,#285A7B</v:row>
+    <v:row id="row_106">106,329.2857,650,300,#82A1B6</v:row>
+    <v:row id="row_107">107,380,723.3333,1152,#1D5073</v:row>
+    <v:row id="row_108">108,416.6667,723.3333,1098,#26587A</v:row>
+    <v:row id="row_109">109,453.3333,723.3333,1058,#2E5E7E</v:row>
+    <v:row id="row_110">110,380,686.6667,1142,#1F5274</v:row>
+    <v:row id="row_111">111,416.6667,686.6667,1068,#2C5C7D</v:row>
+    <v:row id="row_112">112,453.3333,686.6667,1162,#1B4F72</v:row>
+    <v:row id="row_113">113,380,650,1086,#295A7B</v:row>
+    <v:row id="row_114">114,416.6667,650,1065,#2C5D7D</v:row>
+    <v:row id="row_115">115,453.3333,650,1092,#28597A</v:row>
+    <v:row id="row_116">116,525,723.3333,1603,#28597B</v:row>
+    <v:row id="row_117">117,580,723.3333,1703,#1C5073</v:row>
+    <v:row id="row_118">118,525,686.6667,1660,#215476</v:row>
+    <v:row id="row_119">119,580,686.6667,1710,#1B4F72</v:row>
+    <v:row id="row_120">120,525,650,1564,#2D5D7E</v:row>
+    <v:row id="row_121">121,580,650,1688,#1E5174</v:row>
+  </v:table>
+</svg>

@@ -1,0 +1,70 @@
+{# https://d3-graph-gallery.com/graph/barplot_basic.html #}
+
+{# set the dimensions and margins of the graph #}
+{% set margin = obj("top", 30, "right", 30, "bottom", 60, "left", 60) %}
+{% set width = 520 - margin.left - margin.right %}
+{% set height = 400 - margin.top - margin.bottom %}
+
+{# append the svg object to the body of the page #}
+<svg width="{{width + margin.left + margin.right}}" 
+     height="{{height + margin.top + margin.bottom}}"
+     style="background-color: #ffffff;"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:v="https://arce.github.io/odviz">
+  <style>
+    .tick-label { font-family: sans-serif; fill: #333; }
+    .axis-line, .tick-line { stroke: #666; }
+  </style>
+  
+  <g transform="translate({{margin.left}},{{margin.top}})">
+
+    {% set sorted_data = sort_by(data, "Age") %}
+
+    {# X axis: Índice del paciente (de 0 al total de registros) #}
+    {% set x = scaleLinear() 
+          | range(0, width)
+          | domain(0, length(sorted_data)) %}
+    
+    <g transform="translate(0,{{height}})">
+      {{ call(axisBottom(x) | tickCount(5)) }}
+    </g>
+
+    {# Add Y axis: Edad (Límite superior en 100 para mejor lectura) #}
+    {% set y = scaleLinear() 
+          | domain(0, 100) 
+          | range(height, 0) %}
+    <g> {{ call(axisLeft(y) | tickCount(5) | grid(true)) }}</g>
+
+    {# Add X axis label #}
+    <text text-anchor="middle" x="{{ width / 2 }}" y="{{ height + 40 }}" font-family="sans-serif" font-size="12px">
+      Pacientes (Ordenados de menor a mayor edad)
+    </text>
+
+    {# Add Y axis label #}
+    <text text-anchor="middle" transform="rotate(-90)" x="{{ 0 - height / 2 }}" y="-40" font-family="sans-serif" font-size="12px">
+      Edad (Años)
+    </text>
+
+    <g>
+    {% for d in sorted_data %}
+      {% if d.Age and d.Age > 0 %}
+      <a href="#row_{{ loop.index }}" id="shape_{{ loop.index }}">
+        <rect x="{{ scale(x, loop.index) }}"
+              y="{{ scale(y, d.Age) }}"
+              width="1.5"
+              height="{{ height - scale(y, d.Age) }}"
+              fill="#69b3a2"
+              opacity="0.8"/>
+      </a>        
+      {% endif %}
+    {% endfor %}
+    </g>
+  </g>
+  <v:table visualization="chart" columns="ID,Edad">
+    {% for d in sorted_data %}
+      {% if d.Age and d.Age > 0 %}
+      <v:row id="row_{{ loop.index }}">{{ loop.index }},{{ d.Age }}</v:row>
+      {% endif %}
+    {% endfor %}
+  </v:table>
+</svg>

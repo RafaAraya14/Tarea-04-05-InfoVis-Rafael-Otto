@@ -1,0 +1,40 @@
+<svg width="850" height="850" 
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:v="https://arce.github.io/odviz">
+  
+  <style>
+    /* Efecto visual opcional al posicionar el cursor sobre los bloques de datos */
+    a:hover rect { filter: brightness(0.9); stroke: #333; stroke-width: 1px; }
+  </style>
+
+  <rect width="850" height="850" fill="#f8f9fa" rx="12"/>
+  
+  <text x="425" y="35" font-family="Arial" font-size="18" font-weight="bold" text-anchor="middle" fill="#2C3E50">Matriz Multidimensional de Comparación de Hábitos</text>
+  
+  {% for p in panels %}
+  <rect x="{{ p.x }}" y="{{ p.y }}" width="{{ p.w }}" height="{{ p.h }}" fill="#ffffff" stroke="#bdc3c7" stroke-width="1"/>
+  {% endfor %}
+  
+  {% for r in rects %}
+  <a href="#row_{{ loop.index }}" id="shape_{{ loop.index }}">
+    <rect x="{{ r.x }}" y="{{ r.y }}" width="{{ r.w }}" height="{{ r.h }}" fill="{{ r.color }}">
+      <title>Total: {{ r.count }} personas</title>
+    </rect>
+  </a>
+  {% endfor %}
+  
+  {% for d in diagonals %}
+  <rect x="{{ d.cx - 55 }}" y="{{ d.cy - 22 }}" width="110" height="32" fill="#EAECEE" rx="6"/>
+  <text x="{{ d.cx }}" y="{{ d.cy }}" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle" fill="#34495E">{{ d.name }}</text>
+  {% endfor %}
+  
+  {% for t in labels_text %}
+  <text x="{{ t.x }}" y="{{ t.y }}" font-family="Arial" font-size="{{ t.size }}" text-anchor="{{ t.anchor }}" fill="#5D6D7E">{{ t.text }}</text>
+  {% endfor %}
+
+  <v:table visualization="chart" columns="ID_Celda,X_Pos,Y_Pos,Cantidad_Personas,Color_Hex">
+    {% for r in rects %}
+    <v:row id="row_{{ loop.index }}">{{ loop.index }},{{ r.x }},{{ r.y }},{{ r.count }},{{ r.color }}</v:row>
+    {% endfor %}
+  </v:table>
+</svg>

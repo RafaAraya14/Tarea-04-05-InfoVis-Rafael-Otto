@@ -1,0 +1,76 @@
+{# https://d3-graph-gallery.com/graph/custom_theme.html #}
+
+{# set the dimensions and margins of the graph #}
+{% set margin = obj("top", 20, "right", 30, "bottom", 55, "left", 65) %}
+{% set width = 520 - margin.left - margin.right %}
+{% set height = 520 - margin.top - margin.bottom %}
+
+{# append the svg object to the body of the page #}
+<svg width="{{width + margin.left + margin.right}}" 
+     height="{{height + margin.top + margin.bottom}}"
+     style="background-color: #ffffff;"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:v="https://arce.github.io/odviz">
+
+  <g transform="translate({{margin.left}},{{margin.top}})">
+    
+    <rect x="0" y="0" width="{{ width }}" 
+          height="{{ height }}" fill="#ffffff"/>
+
+    {# Add X axis (Dinámico, pero con padding en el lienzo) #}
+    {% set x = scaleLinear() 
+          | domain(data | extent("Age")) 
+          | range(10, width - 10) | nice(5) %}
+    <g transform="translate(0, {{height}})">
+      {{ call(axisBottom(x) | tickCount(10) | grid(true)) }}
+    </g>
+
+    {# Add Y axis (Dinámico, con padding vertical) #}
+    {% set y = scaleLinear() 
+           | domain(data | extent("Blood_Pressure")) 
+           | range(height - 10, 10) | nice(5) %}
+    <g>
+      {{ call(axisLeft(y) | tickCount(10) | grid(true)) }}
+    </g>
+
+    {# Add X axis label #}
+    <text text-anchor="middle" 
+          x="{{ width / 2 }}" 
+          y="{{ height + 40 }}">
+      Edad (Años)
+    </text>
+
+    {# Add Y axis label #}
+    <text text-anchor="middle" transform="rotate(-90)"
+       x="{{ 0 - height / 2 }}" 
+       y="-45">
+      Presión Sanguínea
+    </text>
+
+    {# Color scale #}
+    {% set color = scaleOrdinal() 
+          | domain(["Yes", "No" ]) 
+          | range(["#c44141", "#12b004ff"]) %}
+    
+    <g>
+    {% for d in data %}
+      {% if d.Age and d.Age > 0 and d.Blood_Pressure and d.Blood_Pressure > 0 %}
+      <a href="#row_{{ loop.index }}" id="shape_{{ loop.index }}">
+        <circle cx="{{ scale(x, d.Age) }}"
+                cy="{{ scale(y, d.Blood_Pressure) }}"
+                r="3"
+                fill="{{ scale(color, d.Heart_Disease_Status) }}"
+                fill-opacity="0.8"/>
+      </a>
+      {% endif %}
+    {% endfor %}
+    </g>
+  </g>
+<v:table visualization="chart" columns="ID,Edad,Presion_Sanguinea,Estado_Enfermedad">
+    {% for d in data %}
+      {% if d.Age and d.Age > 0 and d.Blood_Pressure and d.Blood_Pressure > 0 %}
+      <v:row id="row_{{ loop.index }}">{{ loop.index }},{{ d.Age }},{{ d.Blood_Pressure }},{{ d.Heart_Disease_Status }}</v:row>
+      {% endif %}
+    {% endfor %}
+  </v:table>
+</svg>
